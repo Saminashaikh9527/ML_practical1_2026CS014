@@ -7,10 +7,14 @@
 ## 📝 STUDENT DETAILS
 
 **Name:** Samina Mahemood Shaikh
+
 **Roll Number:** 2026CS014
+
 **Date of Submission:** 13/07/2026
+
 **Practical Number:** 1
-**IDE Used:** ☑ Jupyter ☐ Anaconda ☑ VS Code ☐ Google Colab ☐ PyCharm ☐ Other: __________
+
+**IDE Used:** ☑ Jupyter ☐ Anaconda ☑ VS Code ☐ Google Colab ☐ PyCharm ☐ Other
 
 ---
 
